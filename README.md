@@ -69,5 +69,5 @@ Webcam → 240×240 px centre ROI → Edge-density filter (discard empty belt)
 
 ## Team
 
-Kabilan V ([@V-Kabilan]((https://github.com/V-Kabilan))), Rithin R
+Kabilan V ([@V-Kabilan](https://github.com/V-Kabilan)), Rithin R
 Machine Vision course project, Dept. of Mechatronics Engineering, VIT Chennai — 2025–26
