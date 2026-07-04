@@ -35,7 +35,7 @@ Webcam → 240×240 px centre ROI → Edge-density filter (discard empty belt)
 | Single-Channel Relay | Safety cutoff |
 | USB Webcam | 640×480 capture, mounted above conveyor zone |
 
-![Circuit diagram](images/circuit-diagram.jpg)
+![Circuit diagram](circuit-diagram.jpg)
 *12V power architecture — Arduino Uno, L298N, LM2596, relay, servo, dual DC motors*
 
 ## Results
