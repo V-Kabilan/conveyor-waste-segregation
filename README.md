@@ -65,9 +65,9 @@ Webcam → 240×240 px centre ROI → Edge-density filter (discard empty belt)
 - [`detection.py`](detection.py) — vision pipeline + decision logic (host side)
 - [`conveyor_control.ino`](conveyor_control.ino) — Arduino firmware
 - [`docs_final_report.pdf`](docs_final_report.pdf) — full project report
-- [`images/`](images) — circuit diagram
+- [`circuit-diagram.jpg`](circuit-diagram.jpg) — circuit diagram
 
 ## Team
 
-Kabilan V ([@your-github-username](https://github.com/your-github-username)), Rithin R
+Kabilan V ([@V-Kabilan]((https://github.com/V-Kabilan))), Rithin R
 Machine Vision course project, Dept. of Mechatronics Engineering, VIT Chennai — 2025–26
